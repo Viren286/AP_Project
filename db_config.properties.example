@@ -1,0 +1,7 @@
+# Copy this file to db_config.properties (in the folder you run the app from)
+# and fill in your MySQL details. db_config.properties is git-ignored.
+db.url=jdbc:mysql://localhost:3306/
+db.user=root
+db.password=
+# Folder containing mysqldump/mysql, used by Backup/Restore (leave empty if they're on PATH)
+mysql.bin.path=
