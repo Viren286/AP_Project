@@ -35,7 +35,7 @@ src/
    - [`mysql-connector-j`](https://mvnrepository.com/artifact/com.mysql/mysql-connector-j) (JDBC driver)
    - [`jbcrypt`](https://mvnrepository.com/artifact/org.mindrot/jbcrypt) 0.4 (password hashing)
    - [`opencsv`](https://mvnrepository.com/artifact/com.opencsv/opencsv) (CSV export; also needs `commons-lang3`)
-4. **Build and run** (Java 17+):
+4. **Build and run** (Java 17+). The quickest way is `./build.sh` (macOS/Linux) or `build.bat` (Windows), which check for the jars and config, compile, and start the app. To do it by hand:
    ```bash
    # macOS / Linux
    javac -d out -cp "lib/*" $(find src -name "*.java")
